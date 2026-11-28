@@ -30,9 +30,9 @@ Projet ML 3A, sujet 6 : *Autoencodeurs pour le clustering et la détection d'ano
 |---|---|
 | 🚀 **Application en ligne** | [ballguard.streamlit.app](https://ballguard.streamlit.app) |
 | 📦 **Dépôt GitHub** | [khalifasimboro/Projet-ML-3A](https://github.com/khalifasimboro/Projet-ML-3A) |
-| 📓 **Notebook d'analyse** | [`notebooks/autoencodeurs_roulements_v4.ipynb`](notebooks/autoencodeurs_roulements_v5.ipynb) |
-| 🧪 **Étude comparative du groupe** | branche [`feature/gt204-gt205-membre-b`](https://github.com/khalifasimboro/Projet-ML-3A/tree/feature/gt204-gt205-membre-b), résultats dans [`donnees/etude_v6/`](donnees/etude_v6/) |
-| 📄 **Rapport (LaTeX)** | [`rapport/`](rapport/) ([compilation Overleaf](rapport/README_Overleaf.md)) |
+| 📓 **Notebook** | [`notebooks/autoencodeurs_roulements_v5.ipynb`](notebooks/autoencodeurs_roulements_v5.ipynb) |
+| 📄 **Rapport (LaTeX)** | [`rapport/`](rapport/) ((rapport/rapport_ML.pdf)) |
+| 📄 **Présentation ppt** | [`rapport/`](rapport/) ((presentation/Ballguard_presentation.ppt)) |
 | 🗓️ **Planning** | [`planning/GANTT.md`](planning/GANTT.md) |
 
 ## Sommaire
