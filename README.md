@@ -30,11 +30,11 @@ Projet ML 3A, sujet 6 : *Autoencodeurs pour le clustering et la détection d'ano
 |---|---|
 | 🚀 **Application en ligne** | [ballguard.streamlit.app](https://ballguard.streamlit.app) |
 | 📦 **Dépôt GitHub** | [khalifasimboro/Projet-ML-3A](https://github.com/khalifasimboro/Projet-ML-3A) |
+| 💾 **Données (signaux bruts)** | [OneDrive : PFE – Diagnostic des Défauts de Roulements](https://centralecasablanca-my.sharepoint.com/shared?listurl=https%3A%2F%2Fcentralecasablanca%2Dmy%2Esharepoint%2Ecom%2Fpersonal%2Fmeryem%5Fabtane%5Fcentrale%2Dcasablanca%5Fma%2FDocuments&e=5%3A484d27818d7f496ab2272c6d63a66d04&sharingv2=true&fromShare=true&at=9&CT=1795822434709&OR=OWA%2DNT%2DMail&SI=NonSentItems&SLSync=F&id=%2Fpersonal%2Fmeryem%5Fabtane%5Fcentrale%2Dcasablanca%5Fma%2FDocuments%2FPFE%20%2D%20Diagnostic%20des%20D%C3%A9fauts%20de%20Roulements&FolderCTID=0x0120005CC7553704BBC24DBB6EA866E84E363C) (accès réservé aux comptes de l'École Centrale Casablanca) |
 | 📓 **Notebook** | [`notebooks/autoencodeurs_roulements_v5.ipynb`](notebooks/autoencodeurs_roulements_v5.ipynb) |
-| 📄 **Rapport (LaTeX)** | [`rapport/`](rapport/) ((rapport/rapport_ML.pdf)) |
-| 📄 **Présentation ppt** | [`rapport/`](rapport/) ((presentation/Ballguard_presentation.ppt)) |
+| 📄 **Rapport** | [`Rapport/rapport_ML.pdf`](Rapport/rapport_ML.pdf) |
+| 📊 **Présentation** | [`Présentation/Ballguard_presentation.pptx`](Pr%C3%A9sentation/Ballguard_presentation.pptx) |
 | 🗓️ **Planning** | [`planning/GANTT.md`](planning/GANTT.md) |
-
 ## Sommaire
 
 - [En bref](#en-bref)
